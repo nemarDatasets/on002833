@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DataSet2",
-  "description": "EEG dataset containing recordings from multiple subjects. This dataset is mirrored on NEMAR from OpenNeuro (ds002833) and contains preprocessed and raw EEG data in BIDS format.",
+  "description": "This dataset, named DataSet2, is an EEG dataset originally deposited on OpenNeuro (ds002833) and mirrored on NEMAR. It was contributed by Mheich and colleagues. The available documentation gives no details on the experimental paradigm or participants.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,12 @@
       "term": "EEG"
     },
     {
-      "term": "electroencephalography"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "brain imaging"
+      "term": "neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -31,14 +33,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on002833",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.18112/openneuro.ds002833.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on002833",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_specific": "EEG Dataset",
@@ -46,7 +48,7 @@
     "eeg"
   ],
   "sizes": [
-    "42.7 GB (241 files)"
+    "39.76 GB (241 files)"
   ],
   "formats": [
     ".eeg",
